@@ -1,0 +1,6 @@
+# ビルドした実行ファイル
+/imageeditor
+
+# 個人の環境設定
+.claude/settings.local.json
+.DS_Store
